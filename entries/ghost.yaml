@@ -1,0 +1,11 @@
+kind: plugin
+name: ghost
+summary: Publish documents to a Ghost site through the Admin API, as a draft by default; images, updates and unpublish included.
+licence: Apache-2.0
+maintainer: cbergh
+contact: dockitchen@datakitchen.io
+tags: [ghost, blog, publishing, destination]
+package: dockitchen-ghost
+source: https://github.com/DataKitchen/dockitchen
+plugin_kinds: [destination]
+api: ">=1,<2"
