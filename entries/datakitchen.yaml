@@ -1,0 +1,8 @@
+kind: pack
+name: datakitchen
+summary: DataKitchen's house style for blog posts and marketing copy, as a voice that writes in it and a reviewer that checks drafts against it.
+licence: CC-BY-4.0
+maintainer: cbergh
+contact: dockitchen@datakitchen.io
+tags: [house-style, marketing, blog, editing, plain-language, voice, reviewers]
+repo: https://github.com/DataKitchen/dockitchen-pack-datakitchen
